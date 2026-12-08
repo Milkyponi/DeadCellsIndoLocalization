@@ -1,0 +1,8 @@
+*.pak
+*.bak
+*.zip
+*.mo
+*.po
+*.pot
+__pycache__/
+.DS_Store

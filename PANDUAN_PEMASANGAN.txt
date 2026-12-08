@@ -1,0 +1,59 @@
+======================================================================
+DEAD CELLS — LOKALISASI BAHASA INDONESIA (v1.0.0)
+Base Game + Seluruh DLC (English UI / Indonesian Dialogue & Descriptions)
+======================================================================
+
+CAKUPAN MOD
+-----------
+- Diterjemahkan ke Bahasa Indonesia (3.825 string aktif di main.en.mo):
+  Seluruh dialog NPC, bos, cutscene, pet, Lore Room, deskripsi lore biome,
+  seluruh deskripsi mekanik & flavor senjata/skill/mutasi/affix, aturan
+  Malaise, serta tooltip penjelasan Options, Custom Mode, dan Assist Mode.
+- Dipertahankan Bahasa Inggris Original (1.703 string):
+  Menu utama, HUD, nama senjata/item/skill/mutasi, nama monster/bos, dan
+  nama biome/level agar tetap selaras dengan panduan build & wiki internasional.
+- Berlaku untuk semua versi PC: Windows (GOG / Epic / Steam / Offline),
+  Linux Native, dan Steam Deck.
+- Zero-config: mod langsung aktif di slot bahasa English tanpa perlu ganti
+  pengaturan bahasa di menu Options.
+
+PENGGUNA STEAM?
+---------------
+Jika Anda bermain versi Steam, cara paling praktis adalah berlangganan
+langsung di Steam Workshop (tanpa menyentuh file res.pak):
+https://steamcommunity.com/sharedfiles/filedetails/?id=3852783785
+
+CARA PEMASANGAN (WINDOWS — TANPA PYTHON)
+----------------------------------------
+1. Ekstrak seluruh isi file .zip ini ke folder mana saja (atau langsung
+   ke dalam folder instalasi Dead Cells).
+2. Klik dua kali file: INSTALL.bat
+3. Jika folder game tidak terdeteksi otomatis, drag-and-drop atau ketik
+   path folder Dead Cells (folder yang berisi file res.pak).
+4. Ketik 1 lalu tekan Enter untuk memasang mod.
+   (Installer otomatis membuat salinan backup res.pak.orig.bak.)
+5. Jalankan Dead Cells seperti biasa (pastikan bahasa game di English).
+
+CARA PEMASANGAN (LINUX / STEAM DECK / macOS)
+--------------------------------------------
+1. Ekstrak seluruh isi file .zip ini.
+2. Buka terminal di folder hasil ekstrak, lalu jalankan:
+     chmod +x INSTALL.sh && ./INSTALL.sh
+3. Pilih [1] untuk memasang mod (backup res.pak.orig.bak dibuat otomatis).
+4. Jalankan Dead Cells seperti biasa.
+
+CARA UNINSTALL / ROLLBACK KE BAHASA INGGRIS ASLI
+------------------------------------------------
+- Windows: jalankan INSTALL.bat lalu pilih [2].
+- Linux/Steam Deck: jalankan ./INSTALL.sh lalu pilih [2].
+- Manual: hapus res.pak lalu ubah nama res.pak.orig.bak menjadi res.pak.
+
+CATATAN PASCA-UPDATE GAME RESMI
+-------------------------------
+Jika Dead Cells mendapat update resmi dari developer, file res.pak mungkin
+diperbarui sehingga mod kembali ke bahasa Inggris. Hapus res.pak.orig.bak
+lama lalu jalankan ulang installer (atau unduh versi patcher terbaru).
+
+DUKUNGAN PROYEK
+---------------
+Trakteer: https://trakteer.id/milkyponi
